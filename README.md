@@ -66,6 +66,7 @@ over time. Any help is welcome.
     - [ ] \#10  MMC4
     - [x] \#11  Color Dreams
     - [x] \#13  CPROM
+    - [x] \#31  NSF
     - [x] \#46  Color Dreams 46
     - [x] \#66  GNROM
     - [x] \#75  VRC1

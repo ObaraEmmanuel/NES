@@ -678,8 +678,7 @@ static uint8_t read_PRG(Mapper* mapper, uint16_t addr) {
     if(!nsf->bank_switch) {
         return mapper->PRG_ROM[addr - 0x8000];
     }
-    size_t bank_index = (addr - 0x8000) / 0x1000;
-    return *(nsf->bank_ptrs[bank_index] + (addr & 0xfff));
+    return *(nsf->bank_ptrs[addr >> 12 & 7] + (addr & 0xfff));
 }
 
 static void write_PRG(Mapper* mapper, uint16_t addr, uint8_t val) {

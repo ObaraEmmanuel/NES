@@ -101,3 +101,4 @@ int load_UN1ROM(Mapper *mapper);
 int load_mapper180(Mapper *mapper);
 int load_mapper185(Mapper *mapper);
 int load_CPROM(Mapper *mapper);
+int load_NSF31(Mapper *mapper);

@@ -79,6 +79,7 @@ set (SRC
         src/mappers/vrc1.c
         src/mappers/mapper185.c
         src/mappers/cprom.c
+        src/mappers/nsf31.c
 )
 include_directories(
         src
