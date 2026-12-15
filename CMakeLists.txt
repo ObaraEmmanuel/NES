@@ -67,6 +67,7 @@ set (SRC
         src/biquad.c
         src/mixer.c
 
+        src/mappers/scheme.c
         src/mappers/axrom.c
         src/mappers/cnrom.c
         src/mappers/gnrom.c

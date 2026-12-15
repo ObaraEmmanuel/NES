@@ -149,6 +149,8 @@ static void write_PRG(Mapper *mapper, uint16_t address, uint8_t value) {
 }
 
 static void set_PRG_banks(MMC1_t *mmc1, Mapper *mapper) {
+    if (mapper->submapper == 5)
+        return;
     switch (mmc1->PRG_mode) {
         case 0:
         case 1:
